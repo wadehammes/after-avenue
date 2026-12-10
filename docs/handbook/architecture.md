@@ -4,7 +4,7 @@ If you are new here, this page is your map. It explains how the site is structur
 
 ## Tech stack
 
-- **Framework**: Next.js **16.4** (see root [`package.json`](../../package.json)) with the **App Router** and **Turbopack** (default dev and production bundler). Routes live under `src/app/` (`page.tsx`, `layout.tsx`, Route Handlers under `src/app/api/`). Legacy webpack: **`pnpm dev:webpack`** / **`pnpm build:webpack`**.
+- **Framework**: Next.js **16.5** (see root [`package.json`](../../package.json)) with the **App Router** and **Turbopack** (default dev and production bundler). Routes live under `src/app/` (`page.tsx`, `layout.tsx`, Route Handlers under `src/app/api/`). Legacy webpack: **`pnpm dev:webpack`** / **`pnpm build:webpack`**.
 - **UI**: React **19.3**, TypeScript **7** (`pnpm tsc:ci`).
 - **Runtime**: Node **26.x** and **pnpm** **12.16.x** from [`.tool-versions`](../../.tool-versions) (**mise** locally — root [README.md](../../README.md)).
 - **CMS**: Contentful. Content types are generated into `src/contentful/types/`; getters and parsers live in `src/contentful/`.

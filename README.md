@@ -7,8 +7,8 @@ Marketing site: **Next.js App Router**, **React**, **TypeScript**, **CSS Modules
 | Layer | Version / note |
 |-------|----------------|
 | **Node.js** | **26.x** ([`.tool-versions`](./.tool-versions) — run **`mise install`**) |
-| **pnpm** | **12.16.x** (`packageManager` in [`package.json`](./package.json)) |
-| **Next.js** | **16.4.x** (Turbopack default for **`pnpm dev`** / **`pnpm build`**; **`pnpm dev:webpack`** / **`pnpm build:webpack`** optional) |
+| **pnpm** | **12.27.x** (`packageManager` in [`package.json`](./package.json)) |
+| **Next.js** | **16.5.x** (Turbopack default for **`pnpm dev`** / **`pnpm build`**; **`pnpm dev:webpack`** / **`pnpm build:webpack`** optional) |
 | **React** | **19.3.x** |
 | **TypeScript** | **7.x** (`pnpm tsc:ci`; Next **`experimental.useTypeScriptCli`**) |
 | **Lint / format** | **Biome** + **Stylelint** (CSS Modules) |
