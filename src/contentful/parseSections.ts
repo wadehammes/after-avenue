@@ -55,8 +55,7 @@ const _sectionTypeValidation: ContentfulTypeCheck<
 > = true;
 
 export type SectionEntry =
-  | TypeSectionWithoutUnresolvableLinksResponse
-  | undefined;
+  TypeSectionWithoutUnresolvableLinksResponse | undefined;
 
 function narrowSectionContentItem(
   entry:

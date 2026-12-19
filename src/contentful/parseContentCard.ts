@@ -41,8 +41,7 @@ const _contentCardTypeValidation: ContentfulTypeCheck<
 > = true;
 
 export type ContentCardEntry =
-  | TypeComponentContentCardWithoutUnresolvableLinksResponse
-  | undefined;
+  TypeComponentContentCardWithoutUnresolvableLinksResponse | undefined;
 
 export function parseContentfulContentCard(
   entry?: ContentCardEntry,

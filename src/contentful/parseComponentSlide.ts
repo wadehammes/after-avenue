@@ -40,8 +40,7 @@ const _componentSlideTypeValidation: ContentfulTypeCheck<
 > = true;
 
 export type ComponentSlideEntry =
-  | TypeComponentSlideWithoutUnresolvableLinksResponse
-  | undefined;
+  TypeComponentSlideWithoutUnresolvableLinksResponse | undefined;
 
 export function parseContentfulComponentSlide(
   entry?: ComponentSlideEntry,

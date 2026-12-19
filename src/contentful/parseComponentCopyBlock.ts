@@ -24,8 +24,7 @@ const _componentCopyBlockTypeValidation: ContentfulTypeCheck<
 > = true;
 
 export type ComponentCopyBlockEntry =
-  | TypeComponentCopyBlockWithoutUnresolvableLinksResponse
-  | undefined;
+  TypeComponentCopyBlockWithoutUnresolvableLinksResponse | undefined;
 
 export function parseComponentCopyBlock(
   entry?: ComponentCopyBlockEntry,
