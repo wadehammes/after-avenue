@@ -14,8 +14,7 @@ export interface ComponentModules {
 }
 
 export type ComponentModulesEntry =
-  | TypeComponentModulesWithoutUnresolvableLinksResponse
-  | undefined;
+  TypeComponentModulesWithoutUnresolvableLinksResponse | undefined;
 
 export function parseContentfulComponentModules(
   entry?: ComponentModulesEntry,

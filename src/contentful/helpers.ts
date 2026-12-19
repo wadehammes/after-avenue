@@ -15,8 +15,7 @@ type ContentfulRequiredKeys<TFields> = Exclude<
 >;
 
 type ContentfulRequiredSet<TFields, TAdditionalKeys extends string> =
-  | ContentfulRequiredKeys<TFields>
-  | TAdditionalKeys;
+  ContentfulRequiredKeys<TFields> | TAdditionalKeys;
 
 type ContentfulTypeCheckMissingFields<
   TFields,
